@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Your Truth - Truth Ledger</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Truth Ledger</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="share.html" class="active">Share</a></li>
+                <li><a href="truth-table.html">Truth Table</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="page-content">
+            <h2>Share Your Truth</h2>
+            <p>Submit stories, articles, poems, essays, or speak your mind.</p>
+
+            <div class="form-container">
+                <form id="shareForm">
+                    <div class="form-group">
+                        <label for="contentTitle">Title</label>
+                        <input type="text" id="contentTitle" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contentType">Type</label>
+                        <select id="contentType" name="type" required>
+                            <option value="story">Story</option>
+                            <option value="article">Article</option>
+                            <option value="poem">Poem</option>
+                            <option value="essay">Essay</option>
+                            <option value="truth">Speak Your Truth</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contentAuthor">Your Name (optional)</label>
+                        <input type="text" id="contentAuthor" name="author">
+                    </div>
+                    <div class="form-group">
+                        <label for="contentBody">Your Content</label>
+                        <textarea id="contentBody" name="body" required></textarea>
+                    </div>
+                    <button type="submit" class="btn form-btn">Share Your Truth</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Truth Ledger. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
